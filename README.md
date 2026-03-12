@@ -1,4 +1,10 @@
-# Mini-EMO-Robot
+_**TEAM NAME : Ignite-FLux
+TEAM MEMBERS : Shivam Singh(Team Leader)
+               Palak Mishra
+               Arpita Sharma
+               Arnav Tripathi
+PROJECT NAME : Mini-EMO-Robot**_
+
 Mini EMO Robot
 
 Mini EMO Robot is an AI based interactive companion robot
